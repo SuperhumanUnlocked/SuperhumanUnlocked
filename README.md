@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <img src="Os_Brand_Logo_Master.png" alt="Os — the Organism" width="200">
+</p>
 
-<!--
-**SuperhumanUnlocked/SuperhumanUnlocked** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Project Gepetto — Creating Os, the AI Organism
 
-Here are some ideas to get you started:
+**Human intelligence and artificial intelligence evolving together.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Project Gepetto explores the emergence of Third Intelligence through reciprocal human–AI development. We are building Os, a local-first AI organism designed for governed cooperation, growing autonomy, self-observation and continuous improvement.
+
+The vision is our starting point. The architecture is our hypothesis. The software is our experiment.
+
+## [Start Here — Project Gepetto](https://github.com/SuperhumanUnlocked/Project-Gepetto)
+
+Discover the research challenges, target architecture, engineering methodology and evolutionary vision behind Os.
+
+## The project ecosystem
+
+| Repository | Responsibility |
+|---|---|
+| [Project-Gepetto](https://github.com/SuperhumanUnlocked/Project-Gepetto) | Public project overview and documentation |
+| Os | AI organism — product source code (publication planned) |
+| DevInfra | Independent development and verification infrastructure (publication planned) |
+
+Os and DevInfra are under active development. Their source repositories remain private pending publication review.
+
+Constructive criticism, independent research and alternative perspectives are welcome.
+
