@@ -8,6 +8,8 @@
 
 Project Gepetto explores the emergence of Third Intelligence through reciprocal human–AI development. We are building Os, a local-first AI organism designed for governed cooperation, growing autonomy, self-observation and continuous improvement.
 
+Project Gepetto is a long-term research experiment. We are currently building the workbench and architectural foundations for the reciprocal evolution of human and artificial intelligence.
+
 [![Os — The Organism home interface](https://raw.githubusercontent.com/SuperhumanUnlocked/Project-Gepetto/main/assets/graphics/Os_Screenshot_HOME.png)](https://github.com/SuperhumanUnlocked/Project-Gepetto#inside-os)
 
 *Os v1.9.1 — The Organism. Explore the [complete UI showcase](https://github.com/SuperhumanUnlocked/Project-Gepetto#inside-os) and project documentation.*
