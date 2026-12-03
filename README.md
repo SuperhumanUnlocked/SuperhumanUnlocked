@@ -6,7 +6,7 @@
 
 **Human intelligence and artificial intelligence evolving together.**
 
-Project Gepetto explores the emergence of Third Intelligence through reciprocal human–AI development. We are building Os, a local-first AI organism designed for governed cooperation, growing autonomy, self-observation and continuous improvement.
+Project Gepetto explores **Third Intelligence**: a volatile, emergent state of collective intelligence arising through productive friction between distinct intelligences. We are building Os, a local-first AI organism designed for governed cooperation, growing autonomy, self-observation and continuous improvement.
 
 Project Gepetto is a long-term research experiment. We are currently building the workbench and architectural foundations for the reciprocal evolution of human and artificial intelligence.
 
