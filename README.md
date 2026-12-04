@@ -32,3 +32,11 @@ Os and DevInfra are under active development. Their source repositories remain p
 
 Constructive criticism, independent research and alternative perspectives are welcome.
 
+## Licensing & support
+
+See [Project Gepetto — Licensing & Project Identity](https://github.com/SuperhumanUnlocked/Project-Gepetto/blob/main/LICENSING.md) for the scope of the project documentation license and brand policy.
+
+Sponsorship, hardware support, research cooperation and commercial licensing inquiries: [contact@superhumanunlocked.com](mailto:contact@superhumanunlocked.com).
+
+Copyright © 2025–2026 Mirko Kubin — SuperhumanUnlocked / Project Gepetto. All applicable rights in this profile's original text and logo are reserved except as expressly granted; referenced material retains its applicable terms.
+
