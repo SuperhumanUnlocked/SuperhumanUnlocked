@@ -12,7 +12,7 @@ Project Gepetto is a long-term research experiment. We are currently building th
 
 [![Os — The Organism home interface](https://raw.githubusercontent.com/SuperhumanUnlocked/Project-Gepetto/main/assets/graphics/Os_Screenshot_HOME.png)](https://github.com/SuperhumanUnlocked/Project-Gepetto#inside-os)
 
-*Os v1.9.1 — The Organism. Explore the [complete UI showcase](https://github.com/SuperhumanUnlocked/Project-Gepetto#inside-os) and project documentation.*
+*Os v1.9.1 — UI snapshot, December 2, 2026. Explore the [complete UI showcase](https://github.com/SuperhumanUnlocked/Project-Gepetto#inside-os) and project documentation.*
 
 The vision is our starting point. The architecture is our hypothesis. The software is our experiment.
 
@@ -25,10 +25,10 @@ Discover the research challenges, target architecture, engineering methodology a
 | Repository | Responsibility |
 |---|---|
 | [Project-Gepetto](https://github.com/SuperhumanUnlocked/Project-Gepetto) | Public project overview and documentation |
-| Os | AI organism — product source code (publication planned) |
-| DevInfra | Independent development and verification infrastructure (publication planned) |
+| [Os](https://github.com/SuperhumanUnlocked/Os) | AI organism — product source code |
+| [Os-DevInfra](https://github.com/SuperhumanUnlocked/Os-DevInfra) | Independent development and verification infrastructure |
 
-Os and DevInfra are under active development. Their source repositories remain private pending publication review.
+Os and Os-DevInfra are under active development as a research workbench. Fresh-machine installation is not yet supported.
 
 Constructive criticism, independent research and alternative perspectives are welcome.
 
